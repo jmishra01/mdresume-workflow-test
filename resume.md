@@ -1,5 +1,5 @@
 ---
-name: Jane Edited
+name: Jane Doe
 title: Backend Engineer
 email: jane@example.com
 phone: +1 555 010 0199
