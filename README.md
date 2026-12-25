@@ -3,7 +3,7 @@
 A sample resume, written in Markdown and built by GitHub with
 [mdresume](https://github.com/jmishra01/mdresume). Jane Doe is not a real person.
 
-- [See the website](https://jmishra01.github.io/mdresume-workflow-test/)
+- [See the website](https://jmishra01.github.io/mdresume-workflow-test/), which leaves out the email and phone number
 - [Download the PDF from the latest release](https://github.com/jmishra01/mdresume-workflow-test/releases/latest/download/resume.pdf)
 
 ## Edit the resume
